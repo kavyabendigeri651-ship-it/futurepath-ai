@@ -1,4 +1,4 @@
-# FuturePath AI – Deployment Guide (Render)
+#FuturePath AI – Deployment Guide (Render)
 
 ## Option 1: One-Click Blueprint Deploy on Render (Recommended)
 1. Push this `futurepath-ai` folder to a GitHub repository.
